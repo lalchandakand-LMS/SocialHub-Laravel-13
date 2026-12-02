@@ -1,0 +1,1 @@
+@extends('layouts.app') @section('content')<h1>Administration</h1><div class="card"><p>Admin workspace is protected by the admin role middleware. Service, provider, payment and audit management modules are staged for the next implementation phase.</p></div>@endsection

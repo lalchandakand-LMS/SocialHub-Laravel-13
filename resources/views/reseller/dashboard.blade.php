@@ -1,0 +1,1 @@
+@extends('layouts.app') @section('content')<h1>Reseller workspace</h1><div class="card"><p>Reseller workspace is protected by the reseller role middleware. Reseller pricing, API keys and sub-client management are planned next.</p></div>@endsection
